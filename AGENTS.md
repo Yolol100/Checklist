@@ -33,7 +33,7 @@ When result/finalization contracts change, also run the relevant `validate-resul
 - Automated browser/axe evidence does not prove complete WCAG conformance, assistive technology, real Safari/iOS, authenticated flows or payments.
 - Lighthouse is lab evidence, not field Core Web Vitals.
 - A successful repository run supplies bounded evidence only.
-- `website-qa-checklist` owns severity, acceptance, hertest and release advice.
+- `website-qa-checklist` owns severity, acceptance, hertest and release advice. The same executor may perform applicable QA and evidence checks; no separate reviewer or reviewagent is required under WA-CTRL-012.
 - Do not merge, publish, retire this route or declare production Go solely because checks are green.
 
 ## Migration rules
