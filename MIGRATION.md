@@ -34,7 +34,7 @@ The formal-evidence parity migration is complete and the `website-qa-checklist` 
 
 ## Migration acceptance and remaining archive gates
 
-The frozen Checklist parityset, formal evidence semantics, request/run/artifact correlation, independent Website QA owner acceptance and the live controller adapter switch to `Yolol100/Designchecker` have been verified. This is **Source GO for the compatibility/evidence contract only**, not approval of any concrete website or release. See `Yolol100/Designchecker/docs/CHECKLIST-MIGRATION-EVIDENCE.md` for the exact acceptance receipt.
+The frozen Checklist parityset, formal evidence semantics, request/run/artifact correlation, Website QA owner evidence acceptance (same executor permitted; no separate reviewer required) and the live controller adapter switch to `Yolol100/Designchecker` have been verified. This is **Source GO for the compatibility/evidence contract only**, not approval of any concrete website or release. See `Yolol100/Designchecker/docs/CHECKLIST-MIGRATION-EVIDENCE.md` for the exact acceptance receipt.
 
 Before archiving this repository, verify all remaining gates:
 
