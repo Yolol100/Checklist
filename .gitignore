@@ -11,3 +11,19 @@ results/runs/
 results/formal/
 results/latest.json
 results/formal-latest.json
+
+# Additional local-only credential, dependency and log protections
+.env.*
+.envrc
+vendor/
+logs/
+*.log
+.secrets/
+auth.json
+composer-auth.json
+credentials.local.json
+!.env.example
+!.env.sample
+!.env.template
+!.env.dist
+!.env.*.example
