@@ -13,7 +13,7 @@
     "check": "node --check src/net.js && node --check src/public-proxy.js && node --check src/privacy.js && node --check src/concurrency.js && node --check src/contracts.js && node --check src/artifacts.js && node --check src/browser.js && node --check src/checklist.js && node --check src/run.js && node --check src/supplemental.js && node --check src/append-supplemental.js && node --check src/validate-result.js && node --check src/finalize.js && node --check src/validate-formal.js && node --check src/validate-formal-hardening.js"
   },
   "dependencies": {
-    "axe-core": "4.13.0",
+    "axe-core": "4.14.1",
     "playwright": "1.65.1"
   },
   "engines": {
@@ -23,7 +23,8 @@
     "lighthouse": "13.6.0"
   },
   "overrides": {
-    "glob": "14.0.3",
-    "minimatch": "11.0.4"
+    "glob": "14.0.6",
+    "minimatch": "11.0.10",
+    "ws": "8.23.1"
   }
 }
